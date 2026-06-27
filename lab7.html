@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Lab 7 Tasks</h2>
+    
+    <button onclick="task1()">Task 1: User Info</button>
+
+    <button onclick="task2()">Task 2: Arithmetic and Comparison</button>
+
+    <script>
+        // Task 1: Prompt aur Alert
+        function task1() {
+            var name = prompt("Enter your Name:");
+            var regId = prompt("Enter your Registration ID:");
+            alert("Name: " + name + "\nRegistration ID: " + regId);
+        }
+
+        // Task 2: Math aur Comparison
+        function task2() {
+            var n1 = parseFloat(prompt("Enter first number:"));
+            var n2 = parseFloat(prompt("Enter second number:"));
+            alert("Sum: " + (n1 + n2) + 
+                  "\nDifference: " + (n1 - n2) + 
+                  "\nProduct: " + (n1 * n2) + 
+                  "\nQuotient: " + (n1 / n2) + 
+                  "\nGreater: " + (n1 > n2));
+        }
+    </script>
+</body>
+</html>
